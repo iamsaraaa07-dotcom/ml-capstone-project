@@ -1,0 +1,5 @@
+# Basic Project: Number Guessing Game
+
+The computer picks a secret number from 1 to 20. The player gets 5 tries and is told "too low" or "too high" after each guess.
+
+Built with: Python (random, input, if/else, for loop).
